@@ -1,0 +1,10 @@
+Gridlock Solution
+
+Files:
+- README.md
+- gridlock_solution_fixed.py
+- requirements.txt
+- approach.txt
+
+Output:
+- submission.csv

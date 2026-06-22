@@ -1,0 +1,12 @@
+Approach Summary
+
+1. Extracted temporal features from timestamp.
+2. Created cyclical encodings for hour and minute.
+3. Generated lag demand features.
+4. Created rolling mean and rolling standard deviation features.
+5. Decoded geohashes into latitude and longitude.
+6. Built CatBoost and LightGBM models.
+7. Used TimeSeriesSplit cross validation.
+8. Optimized ensemble weights using validation R².
+9. Performed recursive forecasting on test data.
+10. Generated final submission.csv.

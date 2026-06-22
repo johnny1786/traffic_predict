@@ -1,0 +1,13 @@
+{
+  "geohash": 69.43288460514748,
+  "RoadType": 74.85478185561406,
+  "NumberofLanes": 31.68280237403832,
+  "slot": 1.7796419896225935,
+  "geohash+slot": 97.53508695371859,
+  "RoadType+NumberofLanes": 75.15819382732293,
+  "geohash+RoadType": 88.43920793250616,
+  "geohash+hour": 94.81857672884352,
+  "day49_known_prevday_same_geo_slot": 48.33744846457465,
+  "day49_known_day48_geo_mean": 65.59266347116339,
+  "exact_duplicate_groups": 0
+}
